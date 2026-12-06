@@ -33,4 +33,4 @@ https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3941499
 Rossi (2018) **Predicting stock market returns with machine learning.**  
 https://mendoza.nd.edu/wp-content/uploads/2019/07/2018-Alberto-Rossi-Fall-Seminar-Paper-1-Stock-Market-Returns.pdf
 
-
+Equity Premium Puzzle ** Mehra and Prescott
